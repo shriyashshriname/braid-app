@@ -9,8 +9,18 @@ phone — and finish faster than any single connection could.
 
 Windows 10/11, 64-bit. Installs for your user only, no admin needed.
 
-> Windows may show **"Windows protected your PC"** because the installer is new and not yet
-> code-signed. Click **More info → Run anyway**.
+### If your browser or Windows warns you
+
+Braid's installer is new and not yet signed with a paid certificate, so browsers and Windows
+are careful with it. The file is safe to keep:
+
+- **Microsoft Edge:** "Braid-Setup… isn't commonly downloaded" → click **⋯** next to it → **Keep**
+  → **Show more** → **Keep anyway**.
+- **Google Chrome:** "Suspicious download blocked" → open **Downloads** (Ctrl+J) → **Download
+  suspicious file**.
+- **Windows (SmartScreen):** "Windows protected your PC" → **More info** → **Run anyway**.
+
+We are moving Braid to the Microsoft Store so these warnings go away.
 
 ## How to get the most out of it
 
